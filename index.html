@@ -210,7 +210,7 @@ footer{background:#0C0909;padding:1.8rem 3.5rem;display:flex;justify-content:spa
 .exp-body.open{max-height:2000px;opacity:1;}
 .exp-co{font-family:var(--sans);font-size:1rem;font-weight:800;color:var(--ink);margin-bottom:0.25rem;letter-spacing:-0.02em;}
 .exp-dates{font-family:var(--sans);font-size:0.8rem;font-weight:600;color:var(--blue);margin-bottom:0.3rem;white-space:nowrap;}
-.hero-loc{font-size:0.88rem;font-weight:600;color:rgba(255,255,255,0.85);margin:0.9rem 0 0.9rem;font-family:var(--sans);}
+.hero-loc{font-size:0.88rem;font-weight:600;color:#374151 !important;margin:0.9rem 0 0.9rem;font-family:var(--sans);}
 .exp-location{font-family:var(--sans);font-size:0.73rem;color:var(--muted);}
 .exp-title{font-size:0.94rem;font-weight:500;color:var(--ink);margin-bottom:0.8rem;}
 .exp-bullet{font-size:0.85rem;line-height:1.72;color:#4a5568;padding-left:1.2rem;position:relative;margin-bottom:0.55rem;}
@@ -680,6 +680,10 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
   "hasCredential": [
     {
       "@type": "EducationalOccupationalCredential",
+      "name": "Project Management Professional (PMP)"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
       "name": "SAFe 6.0 Scrum Master"
     },
     {
@@ -701,6 +705,21 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
   ]
 }
 </script>
+<style>
+.tp-wrap{margin-top:3.5rem;}
+.tp-label{font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#0f62fe;margin-bottom:1rem;font-family:var(--sans);}
+.tp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.tp-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.tp-card h4{font-family:var(--sans);font-size:0.95rem;font-weight:800;color:var(--ink);margin:0 0 0.15rem;}
+.tp-kind{font-family:var(--sans);font-size:0.72rem;font-weight:600;color:#0f62fe;margin-bottom:0.55rem;}
+.tp-card p{font-family:var(--sans);font-size:0.82rem;line-height:1.6;color:#374151;margin:0;}
+.ts-rows{display:grid;gap:0.9rem;}
+.ts-row{display:grid;grid-template-columns:200px 1fr;gap:1rem;align-items:start;padding-top:0.9rem;border-top:1px solid var(--border);}
+.ts-name{font-family:var(--sans);font-size:0.84rem;font-weight:700;color:var(--ink);}
+.ts-chips{display:flex;flex-wrap:wrap;gap:0.35rem;}
+.ts-chips span{font-size:0.7rem;color:#374151;background:var(--surface);padding:0.2rem 0.55rem;border-radius:4px;font-family:var(--sans);}
+@media(max-width:700px){.ts-row{grid-template-columns:1fr;gap:0.5rem;}}
+</style>
 </head>
 <body>
 <!-- Watermark -->
@@ -855,7 +874,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
       </ul>
     </li>
     <li><a href="javascript:void(0)" onclick="nav('skills')">Skills</a></li>
-    <li><a href="Kia_Montgomery_Resume_ghRefined.docx" target="_blank" class="nav-resume">Resume ↓</a></li>
+    <li><a href="Kia_Montgomery_Resume_2027.docx" target="_blank" class="nav-resume">Resume ↓</a></li>
     <li><a href="javascript:void(0)" onclick="nav('contact')" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
@@ -876,7 +895,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
     <div class="hero-content">
       <div class="hero-eyebrow">
         <span class="hero-eyebrow-line"></span>
-        AI-Enabled Project Manager
+        AI-Enabled Project Manager &amp; Scrum Master
       </div>
       <h1 class="hero-name">
         <span class="hero-first">Kia</span>
@@ -887,15 +906,16 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
         Open to Opportunities
       </div>
       <p class="hero-loc"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:6px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Open to: Atlanta, GA &amp; Remote</p>
-      <p class="hero-bio">AI-enabled Project Manager with an MBA and 8+ years across PMO operations, project planning and delivery, program governance, and HR transformation. Led an $11.1M Oracle PeopleSoft modernization serving 50,000+ users at IBM.</p>
+      <p class="hero-bio">AI-enabled Project Manager with an MBA and 8+ years across project delivery, PMO governance, HR and business transformation. Led an $11.1M enterprise modernization supporting 50,000+ users, combining enterprise project controls with AI product ownership, LLM workflow design and automation.</p>
       <div class="hero-certs">
+        <span class="hcert">PMP</span>
         <span class="hcert">SAFe 6.0 SM</span>
         <span class="hcert">ICP</span>
         <span class="hcert hcert-muted">Howard University MBA</span>
       </div>
       <div class="hero-actions">
         <a href="javascript:void(0)" onclick="nav('work')" class="hbtn hbtn-primary">View Portfolio</a>
-        <a href="Kia_Montgomery_Resume_ghRefined.docx" download class="hbtn hbtn-outline">
+        <a href="Kia_Montgomery_Resume_2027.docx" download class="hbtn hbtn-outline">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v12m0 0-4-4m4 4 4-4M3 19h18"/></svg>
           Resume
         </a>
@@ -1016,18 +1036,18 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
         <button class="atab" onclick="showTab('personal')">Personal</button>
       </div>
       <div class="atab-panel active" id="tab-career">
-        <p>Originally from Houston, I earned my MBA from Howard University in Washington, D.C., where I launched my consulting career. After several years working in D.C., I returned to Houston to take on large-scale HR transformation work, later moved to Dallas, and I'm now relocating to Atlanta to continue building in that space. My background spans HR operations, workforce planning, recruiting, and enterprise software implementation.</p>
+        <p>Originally from Houston, I earned my MBA from Howard University in Washington, D.C., where I launched my consulting career. After several years working in D.C., I returned to Houston to take on large-scale HR transformation work, and I'm now making Atlanta my home base to continue building in that space. My background spans HR operations, workforce planning, recruiting, and enterprise software implementation.</p>
         <p>My work grew into project management, where I became responsible for coordinating large teams, managing deliverables, and keeping complex programs moving. I've always been drawn to the part of a job where I get to figure something out — especially when there isn't already a perfect process in place.</p>
         <p>Moving into full-time consulting, I realized my HR background wasn't a detour — it was a differentiator. I understood what it meant to be on the other side of an implementation, which made me a better PM.</p>
       </div>
       <div class="atab-panel" id="tab-ai">
         <p>A lot of my recent learning has focused on emerging AI and the rapid changes happening in technology. I approach this deliberately — not just following what's popular, but understanding how AI applies to real delivery work.</p>
         <p>I've built hands-on experience with Microsoft Copilot, Claude, IBM WatsonX, and ChatGPT. At IBM, I founded and led a generative AI working group that produced 15+ use cases and a WatsonX assistant demo that informed leadership's cost-benefit decisions on AI adoption.</p>
-        <p>Since May 2026 I've been building AI decision-support tools, EVM trackers, dashboards and a staffing prototype through independent projects, alongside nonprofit volunteer support.</p>
+        <p>Since May 2026 I've been leading CareerOS, an AI-enabled workflow platform, and building EVM trackers, dashboards, a staffing prototype and a JavaScript Workday Skills Autofill Assistant through independent projects.</p>
         <p>I see AI as a capability multiplier for project managers — and I want to be the kind of PM who already knows how to use it when it becomes expected.</p>
       </div>
       <div class="atab-panel" id="tab-personal">
-        <p>Outside of work, I love traveling with my husband, trying new restaurants, working out, and spending time with family and friends. My husband and I are relocating to Atlanta, and I'm looking forward to getting to know the city while staying connected to community and volunteer work.</p>
+        <p>Outside of work, I love traveling with my husband, trying new restaurants, working out, and spending time with family and friends. My husband and I are making Atlanta our next home, and I'm looking forward to getting to know the city while staying connected to community and volunteer work.</p>
         <p>One of my long-term personal goals is to build a family farm in Natchez, Mississippi — a nod to my family roots and the kind of long-term, intentional project I find meaningful outside of work.</p>
         <p>My career has taken turns I couldn't have planned when I started in HR, and I'm glad it did. I enjoy building on what I know, learning what I don't, and staying open to where that takes me next.</p>
       </div>
@@ -1078,7 +1098,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
           </div>
           <div class="sb-edu-item">
             <span class="sb-edu-deg">BBA</span>
-            <span class="sb-edu-school">Sam Houston State · 2016</span>
+            <span class="sb-edu-school">Sam Houston State University</span>
           </div>
         </div>
       </div>
@@ -1091,6 +1111,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
         <div class="sb-card-body">
           <div class="sb-card-label">Certifications</div>
           <div class="sb-cert-pill-row">
+            <span class="sb-cert-pill active-p">PMP</span>
             <span class="sb-cert-pill active-p">SAFe 6.0 SM</span>
             <span class="sb-cert-pill active-p">ICP</span>
             <span class="sb-cert-pill active-p">Workday HCM</span>
@@ -1119,17 +1140,18 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
           <div class="tl-company-badge corp-badge">Independent</div>
           <div class="tl-date-pill">May 2026 – Present</div>
         </div>
-        <h3 class="tl-title">Independent Project Management &amp; AI Enablement</h3>
+        <h3 class="tl-title">AI Enablement Project Manager</h3>
         <div class="tl-location">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Remote
+          Atlanta, GA
         </div>
         <div class="tl-highlights">
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Built a project initiation and planning repository with charter, scope, governance and project controls artifacts; develop AI decision-support tools, EVM trackers, dashboards and a staffing prototype for skills matching, availability and gap analysis.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Advance PMP exam preparation, Agile/Scrum, implementation planning and AI-assisted development through applied projects and continuous learning.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Support nonprofit operations through event planning, vendor sourcing, bid coordination and procurement; standardize documentation, dashboards and workflows.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Led CareerOS, an AI-enabled workflow platform, from requirements and backlog through UAT and release.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Built EVM trackers, dashboards, status reporting and a staffing prototype for AI-assisted project controls.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Developed a JavaScript-based Workday Skills Autofill Assistant using Tampermonkey, with a reusable skills library, job-specific profiles, interactive interface and guided browser automation to reduce manual data entry.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Support nonprofit event planning, vendor sourcing and procurement, and standardized workflows.</div>
         </div>
-        <div class="tl-tags"><span>Project Controls</span><span>EVM</span><span>AI Prototyping</span><span>Dashboards</span><span>Nonprofit Support</span></div>
+        <div class="tl-tags"><span>CareerOS</span><span>EVM</span><span>JavaScript</span><span>Tampermonkey</span><span>AI Prototyping</span></div>
       </div>
     </div>
 
@@ -1148,7 +1170,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
         <h3 class="tl-title">Project Manager</h3>
         <div class="tl-location">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Dallas, TX
+          Houston, TX
         </div>
         <div class="tl-context-strip">$11.1M program · 50,000+ users · 80+ deliverables · SAFe</div>
         <div class="tl-highlights">
@@ -1158,9 +1180,11 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
           <div class="tl-hl"><span class="tl-hl-dot"></span>Governed 150+ change requests through the Change Control Board (CCB), maintaining approved contract value; mitigated approximately 85% of 50+ risks and issues before milestone impact.</div>
           <div class="tl-hl"><span class="tl-hl-dot"></span>Rebuilt labor and cost forecasts using AI-assisted Excel modeling, burn-rate controls and variance analysis; achieved 100% on-time submissions and approximately 5% monthly variance.</div>
           <div class="tl-hl"><span class="tl-hl-dot"></span>Built Power BI and Tableau dashboards tracking 12 KPIs for 15+ executives; leveraged AI-assisted DAX and automated reporting workflows, reducing preparation time by approximately 30%.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Secured client acceptance of 80+ deliverables through structured reviews, testing, formal sign-off and release closeout.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Maintained the RTM and coordinated 80+ deliverables using ServiceNow to centralize requirements requests, assignments, approval workflows, document reviews, open actions and completion notifications.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Secured client acceptance of 80+ deliverables through reviews, testing, formal sign-off and closeout.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Coordinated subcontractor invoicing and financial administration in SAP Concur with Finance.</div>
         </div>
-        <div class="tl-tags"><span>SAFe</span><span>Oracle PeopleSoft</span><span>Power BI</span><span>Tableau</span><span>Microsoft Project</span><span>CCB</span></div>
+        <div class="tl-tags"><span>PMP</span><span>SAFe</span><span>Oracle PeopleSoft</span><span>Power BI</span><span>Tableau</span><span>ServiceNow</span><span>SAP Concur</span><span>CCB</span></div>
       </div>
     </div>
 
@@ -1179,21 +1203,45 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
         <h3 class="tl-title">Senior Consultant</h3>
         <div class="tl-location">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Dallas, TX
+          Houston, TX
         </div>
         <div class="tl-highlights">
           <div class="tl-hl"><span class="tl-hl-dot"></span>Built a requirements traceability matrix (RTM) for 350+ requirements, using AI to support user stories and acceptance criteria; achieved 100% traceability to testing and approvals.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Facilitated sprint planning, backlog refinement and PI planning for 4 SAFe Agile teams, raising sprint commitment reliability to approximately 85%.</div>
           <div class="tl-hl"><span class="tl-hl-dot"></span>Reduced testing backlog by approximately 30% through Jira defect governance and PeopleSoft regression testing; cut average resolution time from 10 to 6 days.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Developed WalkMe training and release communications for 500+ users, reducing repeat support questions by approximately 25%.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Facilitated sprint planning and backlog refinement with delivery teams in a SAFe environment.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Developed WalkMe training for 500+ users, reducing repeat support questions by approximately 25%.</div>
           <div class="tl-hl"><span class="tl-hl-dot"></span>Founded a generative AI working group, developing 15+ Copilot and Claude use cases and an IBM watsonx Assistant prototype to inform adoption decisions.</div>
         </div>
         <div class="tl-tags"><span>Business Analysis</span><span>RTM</span><span>SAFe</span><span>Jira</span><span>WalkMe</span><span>watsonx</span></div>
       </div>
     </div>
 
-    <!-- Accenture -->
+    <!-- Howard -->
     <div class="tl-item reveal" data-side="right">
+      <div class="tl-node">
+        <div class="tl-node-inner">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+        </div>
+      </div>
+      <div class="tl-card">
+        <div class="tl-card-header">
+          <div class="tl-company-badge gov-badge" style="background:#8b1a2b;color:white;">Howard University</div>
+          <div class="tl-date-pill">Aug 2021 – May 2023</div>
+        </div>
+        <h3 class="tl-title">MBA Graduate Student</h3>
+        <div class="tl-location">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Washington, D.C.
+        </div>
+        <div class="tl-highlights">
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Completed an MBA on a graduate assistantship, including a summer consulting internship at Accenture.</div>
+        </div>
+        <div class="tl-tags"><span>MBA</span><span>Graduate Assistantship</span></div>
+      </div>
+    </div>
+
+    <!-- Accenture -->
+    <div class="tl-item reveal" data-side="left">
       <div class="tl-node">
         <div class="tl-node-inner">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
@@ -1210,15 +1258,15 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
           Washington, D.C.
         </div>
         <div class="tl-highlights">
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Developed a phased relocation and change adoption plan for 150+ employees, benchmarking packages against 5 peer organizations.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Analyzed survey data and presented executive recommendations on engagement and retention risk; developed future-state process maps and governance materials.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Developed a phased relocation and change adoption plan for 150+ employees, benchmarked against 5 peers.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Analyzed survey data and presented executive recommendations on retention; built process maps.</div>
         </div>
         <div class="tl-tags"><span>Change Mgmt</span><span>OCM</span><span>Strategy</span></div>
       </div>
     </div>
 
-    <!-- HRRM Division Manager -->
-    <div class="tl-item reveal" data-side="left">
+    <!-- HRRM -->
+    <div class="tl-item reveal" data-side="right">
       <div class="tl-node">
         <div class="tl-node-inner">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
@@ -1227,7 +1275,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
       <div class="tl-card">
         <div class="tl-card-header">
           <div class="tl-company-badge gov-badge">HRRM</div>
-          <div class="tl-date-pill">Jan 2018 – Aug 2021</div>
+          <div class="tl-date-pill">Aug 2016 – Aug 2021</div>
         </div>
         <h3 class="tl-title">HR Division Manager</h3>
         <div class="tl-location">
@@ -1235,26 +1283,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
           Houston, TX
         </div>
         <div class="tl-highlights">
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Led 8 HR staff and managed employee relations, regulatory compliance, investigations and performance management; coached 20+ managers and 6 directors.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Managed $1M to $3M in annual workforce spend and supported restructuring across 6 divisions affecting 200+ positions.</div>
-          <div class="tl-hl"><span class="tl-hl-dot"></span>Oversaw recruiting for 100+ positions annually using NeoGov and Workday.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Led 8 HR staff, employee relations and compliance; coached 20+ managers and 6 directors.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Managed $1M to $3M in annual workforce spend; supported 6-division restructuring of 200+ positions.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Oversaw recruiting for 100+ positions annually using NeoGov and Workday, plus onboarding and benefits.</div>
+          <div class="tl-hl"><span class="tl-hl-dot"></span>Coordinated PeopleSoft payroll migration, UAT and training for 500+ employees; no missed pay cycles.</div>
         </div>
-        <div class="tl-tags"><span>HR Strategy</span><span>Workday</span><span>NeoGov</span><span>Budget</span></div>
-      </div>
-    </div>
-
-    <!-- HRRM Coordinator -->
-    <div class="tl-item reveal" data-side="right">
-      <div class="tl-node tl-node-sm">
-        <div class="tl-node-inner-sm"></div>
-      </div>
-      <div class="tl-card tl-card-sm">
-        <div class="tl-card-header">
-          <div class="tl-company-badge gov-badge">HRRM</div>
-          <div class="tl-date-pill">Aug 2016 – Jan 2018</div>
-        </div>
-        <h3 class="tl-title" style="font-size:0.9rem;">HR Coordinator</h3>
-        <p style="font-size:0.8rem;color:var(--muted);margin:0.4rem 0 0;">Supported HR operations, employee onboarding and benefits orientation. Coordinated PeopleSoft payroll migration, data migration, UAT and training for 500+ employees, with zero missed pay cycles at go-live.</p>
+        <div class="tl-tags"><span>HR Strategy</span><span>Workday</span><span>NeoGov</span><span>PeopleSoft</span><span>Budget</span></div>
       </div>
     </div>
 
@@ -2164,7 +2198,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
     <div class="art-breadcrumb"><a href="javascript:void(0)" onclick="nav('work')">↑ Portfolio</a> / HR Transformation</div>
     <div class="art-cat">👥 HR Transformation · HR-02</div>
     <h2 class="art-title">Key Personnel<br/><em>Resume Tracker</em></h2>
-    <p class="art-sub">7 Profiles · LCAT · Clearance · Experience · Proposal-Ready Format</p>
+    <p class="art-sub">7 Profiles · LCAT · Background Check · Experience · Proposal-Ready Format</p>
     <div class="art-meta">
       <div><div class="art-meta-lbl">Key Personnel</div><div class="art-meta-val">7</div></div>
       <div><div class="art-meta-lbl">Cleared</div><div class="art-meta-val">3</div></div>
@@ -2174,12 +2208,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
   </div>
   <div class="art-body">
     <h3>What <em>This Demonstrates</em></h3>
-    <p>Key personnel tracking serves two purposes: active project resource management and proposal readiness. IBM maintains standardized resume formats so qualified staff can be quickly slotted into proposals. For the PM, this tracker ensures clearance levels, education requirements, and relevant experience are documented and current — critical for consulting engagements where key personnel substitutions require client approval.</p>
+    <p>Key personnel tracking serves two purposes: active project resource management and proposal readiness. IBM maintains standardized resume formats so qualified staff can be quickly slotted into proposals. For the PM, this tracker ensures background-check status, education requirements, and relevant experience are documented and current — critical for consulting engagements where key personnel substitutions require client approval.</p>
 
-    <table class="data-table" style="margin:1.5rem 0;"><thead><tr><th>Name</th><th>Role</th><th>LCAT</th><th>Education</th><th>Clearance</th><th>Relevant Experience</th><th>Certs</th></tr></thead><tbody>
-      <tr><td><strong>Kia Montgomery</strong></td><td>Project Manager</td><td>Sr. Consultant</td><td>MBA — Howard University 2023</td><td>Public Trust</td><td>5 yrs HR management; 2 yrs IBM consulting; SAFe; Jira; AI platform deployments</td><td>SAFe 6.0 SM · PMP (pending)</td></tr>
-      <tr><td><strong>Marcus Chen</strong></td><td>Lead Developer</td><td>Sr. Consultant</td><td>MS Computer Science — Georgia Tech</td><td>Public Trust</td><td>8 yrs enterprise software dev; 3 AI platform builds; Python, Node.js, REST API, CloudAI SDK</td><td>AWS Solutions Architect</td></tr>
-      <tr><td><strong>Priya Nair</strong></td><td>Integration Lead</td><td>Sr. Consultant</td><td>BS Computer Engineering — UT Austin</td><td>Public Trust</td><td>6 yrs HRIS integrations; Workday certified partner; ADP, ServiceNow, MuleSoft</td><td>Workday Integration Core</td></tr>
+    <table class="data-table" style="margin:1.5rem 0;"><thead><tr><th>Name</th><th>Role</th><th>LCAT</th><th>Education</th><th>Background Check</th><th>Relevant Experience</th><th>Certs</th></tr></thead><tbody>
+      <tr><td><strong>Kia Montgomery</strong></td><td>Project Manager</td><td>Sr. Consultant</td><td>MBA — Howard University 2023</td><td>Cleared</td><td>5 yrs HR management; 2 yrs IBM consulting; SAFe; Jira; AI platform deployments</td><td>SAFe 6.0 SM · PMP (pending)</td></tr>
+      <tr><td><strong>Marcus Chen</strong></td><td>Lead Developer</td><td>Sr. Consultant</td><td>MS Computer Science — Georgia Tech</td><td>Cleared</td><td>8 yrs enterprise software dev; 3 AI platform builds; Python, Node.js, REST API, CloudAI SDK</td><td>AWS Solutions Architect</td></tr>
+      <tr><td><strong>Priya Nair</strong></td><td>Integration Lead</td><td>Sr. Consultant</td><td>BS Computer Engineering — UT Austin</td><td>Cleared</td><td>6 yrs HRIS integrations; Workday certified partner; ADP, ServiceNow, MuleSoft</td><td>Workday Integration Core</td></tr>
       <tr><td><strong>Devon Ross</strong></td><td>Solutions Architect</td><td>Consultant</td><td>BS Information Systems — Howard University</td><td>None</td><td>4 yrs cloud architecture; Azure/AWS; Workday data model SME; SOC 2 design</td><td>Azure Solutions Architect</td></tr>
       <tr><td><strong>Tanya Osei</strong></td><td>Business Analyst</td><td>Associate</td><td>MBA — Spelman College 2024</td><td>None</td><td>2 yrs business analysis; requirements elicitation; process mapping; Confluence; Jira</td><td>IIBA ECBA</td></tr>
       <tr><td><strong>IBM Scrum Master</strong></td><td>Scrum Master</td><td>Consultant</td><td>BS Computer Science</td><td>None</td><td>5 yrs SAFe delivery; 3 ART-level PI Planning events; coaching 4–8 person teams</td><td>SAFe 6.0 SM · CSM</td></tr>
@@ -2187,7 +2221,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
     </tbody></table>
     <div class="cs-callout">Key personnel substitutions on this engagement require written client approval per SOW Section 5.2. Any substitution must meet equal or greater qualifications. PM maintains this tracker current for both active management and rapid proposal staffing.</div>
     <h3>HR Skills <em>Demonstrated</em></h3>
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem;"><span class="tag tag-teal">Personnel Management</span><span class="tag tag-teal">LCAT Classification</span><span class="tag tag-teal">Proposal Staffing</span><span class="tag tag-teal">Clearance Tracking</span></div>
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem;"><span class="tag tag-teal">Personnel Management</span><span class="tag tag-teal">LCAT Classification</span><span class="tag tag-teal">Proposal Staffing</span><span class="tag tag-teal">Background Check Tracking</span></div>
   </div>
   <div class="art-nav"><a href="javascript:void(0)" onclick="nav('hr-new-a')">← Labor Report</a><span>HR-NEW-B</span><a href="javascript:void(0)" onclick="nav('hr-new-c')">Next: Onboarding Checklist →</a></div>
 </div>
@@ -4262,7 +4296,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
       </div>
       <div class="sk-name">Agile / SAFe</div>
       <div class="sk-bar-wrap"><div class="sk-bar" data-w="90"><div class="sk-fill" style="--c:#f59e0b"></div></div><span class="sk-pct">90%</span></div>
-      <div class="sk-chips"><span>SAFe 6.0</span><span>Jira</span><span>PI Planning</span></div>
+      <div class="sk-chips"><span>SAFe 6.0</span><span>Jira</span><span>Confluence</span></div>
     </div>
 
     <div class="sk-item" style="--accent:#6366f1">
@@ -4271,7 +4305,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
       </div>
       <div class="sk-name">Reporting &amp; Analytics</div>
       <div class="sk-bar-wrap"><div class="sk-bar" data-w="92"><div class="sk-fill" style="--c:#6366f1"></div></div><span class="sk-pct">92%</span></div>
-      <div class="sk-chips"><span>Power BI</span><span>Tableau</span><span>KPIs</span></div>
+      <div class="sk-chips"><span>Power BI</span><span>Tableau</span><span>Excel</span></div>
     </div>
 
     <div class="sk-item" style="--accent:#10a37f">
@@ -4280,7 +4314,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
       </div>
       <div class="sk-name">AI Enablement</div>
       <div class="sk-bar-wrap"><div class="sk-bar" data-w="85"><div class="sk-fill" style="--c:#10a37f"></div></div><span class="sk-pct">85%</span></div>
-      <div class="sk-chips"><span>Copilot</span><span>WatsonX</span><span>Claude</span></div>
+      <div class="sk-chips"><span>Claude</span><span>ChatGPT</span><span>Copilot</span><span>watsonx</span></div>
     </div>
 
     <div class="sk-item" style="--accent:#e11d48">
@@ -4289,15 +4323,44 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
       </div>
       <div class="sk-name">HRIS &amp; Systems</div>
       <div class="sk-bar-wrap"><div class="sk-bar" data-w="88"><div class="sk-fill" style="--c:#e11d48"></div></div><span class="sk-pct">88%</span></div>
-      <div class="sk-chips"><span>Workday</span><span>PeopleSoft</span><span>NeoGov</span></div>
+      <div class="sk-chips"><span>Workday</span><span>PeopleSoft</span><span>NeoGov</span><span>WalkMe</span></div>
     </div>
 
+  </div>
+
+  <!-- AI & Technical Projects -->
+  <div class="tp-wrap reveal">
+    <div class="tp-label">AI &amp; Technical Projects</div>
+    <div class="tp-grid">
+      <div class="tp-card"><h4>CareerOS</h4><div class="tp-kind">AI-enabled workflow platform</div><p>Led from requirements and backlog through UAT and release. Built match scoring, LLM drafting and scheduled sourcing.</p></div>
+      <div class="tp-card"><h4>PM Trigger Router</h4><div class="tp-kind">AI project controls</div><p>Built JSON prompts that turn meeting notes into artifact updates.</p></div>
+      <div class="tp-card"><h4>Workday Skills Autofill Assistant</h4><div class="tp-kind">Browser automation</div><p>JavaScript and Tampermonkey tool with a reusable skills library, job-specific profiles and an interactive interface that reduces manual data entry.</p></div>
+      <div class="tp-card"><h4>PM Portfolio</h4><div class="tp-kind">GitHub Pages</div><p>PMBOK-aligned artifacts for a mock HR onboarding project, published as this site.</p></div>
+    </div>
+  </div>
+
+  <!-- Technical Stack -->
+  <div class="tp-wrap reveal">
+    <div class="tp-label">Technical Stack</div>
+    <div class="ts-rows">
+      <div class="ts-row"><div class="ts-name">PMO &amp; Product Delivery</div><div class="ts-chips"><span>SDLC</span><span>Microsoft Project</span><span>Jira</span><span>Confluence</span><span>Monday.com</span><span>ServiceNow</span><span>RAID</span><span>CCB</span><span>EVM</span><span>Forecasting</span><span>Requirements</span><span>Backlog prioritization</span><span>UAT</span><span>Release management</span><span>Agile/Scrum</span><span>SAFe</span></div></div>
+      <div class="ts-row"><div class="ts-name">HR &amp; Enterprise Systems</div><div class="ts-chips"><span>PeopleSoft</span><span>Workday</span><span>NeoGov</span><span>WalkMe</span><span>Workforce planning</span><span>Change management</span></div></div>
+      <div class="ts-row"><div class="ts-name">Data &amp; Reporting</div><div class="ts-chips"><span>Excel</span><span>Power BI</span><span>Tableau</span><span>Dashboard development</span><span>Data visualization</span><span>Reporting automation</span></div></div>
+      <div class="ts-row"><div class="ts-name">AI &amp; Automation</div><div class="ts-chips"><span>Claude</span><span>ChatGPT</span><span>Microsoft Copilot</span><span>IBM watsonx</span><span>Prompt engineering</span><span>AI-assisted process improvement</span><span>Workflow automation</span><span>Browser automation</span></div></div>
+      <div class="ts-row"><div class="ts-name">Web Tools (AI-assisted)</div><div class="ts-chips"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>DOM manipulation</span><span>Tampermonkey</span><span>GitHub</span></div></div>
+    </div>
   </div>
 
   <!-- Certifications — horizontal scroll cards -->
   <div class="certs-row-wrap reveal" style="margin-top:3.5rem;">
     <div class="certs-row-label">Certifications &amp; Education</div>
     <div class="certs-scroll-row">
+      <div class="cert-chip active-cert">
+        <div class="cert-chip-icon" style="background:linear-gradient(135deg,#2563eb,#0891b2)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
+        <div><div class="cert-chip-name">PMP</div><div class="cert-chip-org">PMI · Active</div></div>
+      </div>
       <div class="cert-chip active-cert">
         <div class="cert-chip-icon" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
@@ -4350,7 +4413,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
         <div class="cert-chip-icon" style="background:linear-gradient(135deg,#2563eb,#7c3aed)">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
         </div>
-        <div><div class="cert-chip-name">BBA</div><div class="cert-chip-org">Sam Houston State · 2016</div></div>
+        <div><div class="cert-chip-name">BBA</div><div class="cert-chip-org">Sam Houston State University</div></div>
       </div>
     </div>
   </div>
@@ -4406,7 +4469,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
     <p class="contact-body">I'm actively seeking Project Manager and Program Manager roles in AI and technology, both in Atlanta, GA and remote. I'm open to on-site or hybrid work in Atlanta as well as fully remote opportunities. If you're building something that needs a PM who understands both the people side and the delivery side — let's talk.</p>
     <div class="contact-links">
       <a href="https://linkedin.com/in/kiamontgomery" target="_blank" rel="noopener" class="c-link primary">LinkedIn ↗</a>
-      <a href="Kia_Montgomery_Resume_ghRefined.docx" download class="c-link">
+      <a href="Kia_Montgomery_Resume_2027.docx" download class="c-link">
         <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:5px" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M3 19h18"/></svg>
         Resume
       </a>
@@ -4418,7 +4481,7 @@ nav a:hover, nav a.active{ color:#0f62fe !important; }
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 <footer>
-  <span class="footer-copy">© 2026 Kia Montgomery &nbsp;·&nbsp; <a href="Kia_Montgomery_Resume_ghRefined.docx" target="_blank" style="color:var(--blue-mid);text-decoration:underline;">Download Resume</a> · All artifacts are mock deliverables for portfolio demonstration purposes</span>
+  <span class="footer-copy">© 2026 Kia Montgomery &nbsp;·&nbsp; <a href="Kia_Montgomery_Resume_2027.docx" target="_blank" style="color:var(--blue-mid);text-decoration:underline;">Download Resume</a> · All artifacts are mock deliverables for portfolio demonstration purposes</span>
   <div class="footer-links">
     <a href="javascript:void(0)" onclick="nav('top')">Top</a>
     <a href="javascript:void(0)" onclick="nav('work')">Portfolio</a>
